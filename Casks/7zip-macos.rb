@@ -1,8 +1,8 @@
 cask "7zip-macos" do
   # "<port>,<upstream>": the tag is v<port>, the disk image is named after both.
   # Rewritten on every release by yrambler2001/7zip-macos's release workflow (Mac/scripts/update-cask.sh).
-  version "1.2.1,26.04"
-  sha256 "c8d6957c38c48bca707ef0aac8e668ef177ce662ff26dc19bc9b5536161f8c2b"
+  version "1.3.0,26.06"
+  sha256 "e043d13a0fb40cad952d16b3da58e9a7ad7f1d0c371dc499ad6dc436645d6114"
 
   url "https://github.com/yrambler2001/7zip-macos/releases/download/v#{version.csv.first}/7-Zip-#{version.csv.second}-macOS-#{version.csv.first}.dmg"
   name "7-Zip for macOS"
